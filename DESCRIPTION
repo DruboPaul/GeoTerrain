@@ -1,0 +1,21 @@
+Package: GeoTerrain
+Title: GeoTerrain 3D Terrain System
+Version: 1.0.0
+Authors@R: person("Your", "Name", role = c("aut","cre"))
+Description: CSV to DEM, contours, 3D terrain with Kriging
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Imports: 
+    shiny,
+    sf,
+    terra,
+    gstat,
+    ggplot2,
+    viridis,
+    rayshader,
+    rgl,
+    zip,
+    bslib,
+    thematic,
+    shinycssloaders
